@@ -1,0 +1,10 @@
+EchoNet-Dynamic/
+runs/
+.venv/
+__pycache__/
+*.zip
+*.avi
+*.csv
+*.pt
+*.png
+!results/test_scatter.png
